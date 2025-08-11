@@ -1,0 +1,52 @@
+body{
+    background-color: mediumpurple;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    opacity:;
+}
+h1{
+    color: white;
+    -webkit-text-stroke: 0.95px;
+    -webkit-text-stroke-color:black;
+    font-size: 60px;
+}
+label{
+
+    font-size: 20px;
+    color: white;
+    -webkit-text-stroke: 0.35px;
+    -webkit-text-stroke-color:black;
+
+}
+fieldset{
+    width: 500px;
+    height: 1450px;
+    border-radius: 50px;
+    background-color:darkslateblue;
+    border: none;
+}
+input{
+    border-radius: 40px;
+    width: 350px;
+    height: 20px;
+    background-color:mediumslateblue;
+    color: white;
+
+}
+button{
+
+    height: 40px;
+    width: 200px;
+    background-color: indigo;
+    color: aliceblue;
+    border-radius: 50px;
+
+}
+
+
+button:hover{
+    cursor: pointer;
+    background-color:rebeccapurple;
+}
